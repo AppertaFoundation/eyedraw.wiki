@@ -1,3 +1,5 @@
+## SVG
+
 ### Pros of SVG
 
 * Creates live DOM elements
@@ -12,6 +14,8 @@
 
 * Moving to a pure SVG application requires significant and costly reworking of the entire code base
 * Querying tools to interrogate SVG drawings would be required for reporting
+
+## Canvas
 
 ### Pros of Canvas
 
