@@ -1,8 +1,3 @@
-## Questions
+Welcome to the Eyedraw Wiki page
 
-
-
-## Features
-
-Automated JSDocs created during build process for each feature release using grunt-jsdoc plugin
-Hosted JSDocs to link to from Github Page. Allows users to view live documentation
+The Wiki contains information regarding the current state of project development, suggested features to implement in future phases, a discussion around the benefits of removing the dependancy on the Canvas element and existing questions relating to the current documentation and workflow processes
