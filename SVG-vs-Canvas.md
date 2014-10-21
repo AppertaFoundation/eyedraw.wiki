@@ -1,5 +1,3 @@
-# SVG vs Canvas
-
 ### Pros of SVG
 
 * Creates live DOM elements
