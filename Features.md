@@ -5,8 +5,9 @@
 * Automatically generated list of Doodles created from JSDoc 
 
 ### Reporting
-* Better reporting on completed Eyedraws to interrogate data saved in database on existing images
-* Augmenting JSON 
+* Reporting on completed Eyedraw images to interrogate data saved in database
+* Augmenting JSON with more data and serialising current reporting string to allow better interrogation
+* Creation of reporting tools to allow customisable queries on stored data
 
 ### Automated Build tool 
 * Build tool allowing users to upload an SVG sketch and generate a Configurable Doodle object
