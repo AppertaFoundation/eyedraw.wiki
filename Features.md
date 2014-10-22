@@ -16,7 +16,7 @@
 * Online drawing interface for Doodle sketching to create new Doodles
 * SVG to canvas conversion tool to remove dependancy on manual spreadsheet
 
-### Iconography
+### Doodle Iconography
 * Iconography review to make doodle types more obvious, recognisable to clinicians and medical fellows
 
 ## Possible tasks for sprint
