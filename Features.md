@@ -3,7 +3,7 @@
 * Hosted JSDocs to link to from Github Page. Allows users to view live documentation
 * Augmented Doodles meta data in JSDocs to easily view existing Library of objects
 * Automatically generated list of Doodles created from JSDoc 
-* How to find an existing doodle and where this documentation exists and a visual guide
+* Document how to find an existing doodle, where this documentation exists and a visual guide of icons, their name and description
 
 ### Reporting
 * Reporting on completed Eyedraw images to interrogate data saved in database
