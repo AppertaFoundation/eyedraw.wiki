@@ -19,6 +19,6 @@
 ### Iconography
 * Iconography review to make doodle types more obvious, recognisable to clinicians and medical fellows
 
-## Suggested tasks for sprint
+## Possible tasks for sprint
 * SVG to canvas conversion tool to remove dependancy on manual spreadsheet
 * Automatically generated list of Doodles created from JSDoc 
