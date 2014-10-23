@@ -1,6 +1,6 @@
 ### Documentation
 * Hosted JSDocs to link to from Github Page. Allows users to view live documentation
-* Augmented Doodles meta data in JSDocs to easily view existing Library of objects
+* Augmented Doodles meta data in JSDocs to easily view existing Library of objects and their behaviour/descriptions
 * Augment their JSDoc annotations to make the existing grunt-jsdoc docs more readable. Requires better headings and semantic structure
 
 ### Reporting
