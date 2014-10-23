@@ -12,7 +12,6 @@
 * Build tool allowing users to upload an SVG sketch and generate a Configurable Doodle object
 * Refactor existing Doodle classes to allow Doodles to be created with build tool
 * Online drawing interface for Doodle sketching to create new Doodles
-* SVG to canvas conversion tool to remove dependancy on manual spreadsheet
 
 ### Doodle Iconography
 * Iconography review to make doodle types more obvious, recognisable to clinicians and medical fellows
