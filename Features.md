@@ -14,4 +14,4 @@
 * Online drawing interface for Doodle sketching to create new Doodles
 
 ### Doodle Iconography
-* Iconography review to make doodle types more obvious, recognisable to clinicians and medical fellows
+* Iconography review to make doodle types more obvious and recognisable to clinicians and medical fellows
