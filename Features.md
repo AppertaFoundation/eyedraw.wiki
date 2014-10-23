@@ -1,10 +1,7 @@
 ### Documentation
-* Automated JSDocs created during build process for each feature release using grunt-jsdoc plugin
 * Hosted JSDocs to link to from Github Page. Allows users to view live documentation
 * Augmented Doodles meta data in JSDocs to easily view existing Library of objects
-* Automatically generated list of Doodles created from JSDoc 
-* Document how to find an existing doodle, where this documentation exists and a visual guide of icons, their name and description
-* Augment their jsDoc annotations to make the existing grunt-jsdoc more readable. Requires better headings and semantic structure
+* Augment their JSDoc annotations to make the existing grunt-jsdoc docs more readable. Requires better headings and semantic structure
 
 ### Reporting
 * Reporting on completed Eyedraw images to interrogate data saved in database
